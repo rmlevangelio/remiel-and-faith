@@ -240,6 +240,10 @@ export default function WeddingPartyCard() {
                 <span className="wp-name-text">Ma. Kimberly Cruz</span>
                 <span className="wp-name-role">Flower Girl</span>
               </div>
+              <div className="wp-name-item">
+                <span className="wp-name-text">Martinna Kaela Crisostomo</span>
+                <span className="wp-name-role">Flower Girl</span>
+              </div>
             </div>
           </div>
         </div>
