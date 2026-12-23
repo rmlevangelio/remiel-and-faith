@@ -17,7 +17,7 @@ import GiftCard from '../components/GiftCard';
 import KeyDatesCard from '../components/KeyDatesCard';
 
 export default function Home() {
-  const countdown = useCountdown('2027-03-15T16:30:00');
+  const countdown = useCountdown('2027-03-15T15:30:00');
 
   return (
     <>

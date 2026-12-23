@@ -18,14 +18,14 @@ export default function KeyDatesCard() {
           <div className="reminder-dot" style={{ background: 'var(--rose)' }}></div>
           <div>
             <div className="reminder-text">Ceremony Begins</div>
-            <div className="reminder-date">March 15, 2027 · 4:30 PM</div>
+            <div className="reminder-date">March 15, 2027 · 3:30 PM</div>
           </div>
         </div>
         <div className="reminder-item">
           <div className="reminder-dot" style={{ background: '#a78bfa' }}></div>
           <div>
             <div className="reminder-text">Reception &amp; Dancing</div>
-            <div className="reminder-date">March 15, 2027 · 7:30 PM</div>
+            <div className="reminder-date">March 15, 2027 · 6:30 PM</div>
           </div>
         </div>
       </div>

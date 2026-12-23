@@ -255,7 +255,7 @@ export default function WeddingPartyCard() {
           </div>
           <div className="wp-programme-list">
             <div className="wp-prog-item">
-              <div className="wp-prog-time">4:00 PM</div>
+              <div className="wp-prog-time">3:00 PM</div>
               <div className="wp-prog-dot"></div>
               <div className="wp-prog-event">
                 <div className="wp-prog-title">Guests Arrive &amp; Are Seated</div>
@@ -263,7 +263,7 @@ export default function WeddingPartyCard() {
               </div>
             </div>
             <div className="wp-prog-item">
-              <div className="wp-prog-time">4:30 PM</div>
+              <div className="wp-prog-time">3:30 PM</div>
               <div className="wp-prog-dot"></div>
               <div className="wp-prog-event">
                 <div className="wp-prog-title">Processional</div>
@@ -271,7 +271,7 @@ export default function WeddingPartyCard() {
               </div>
             </div>
             <div className="wp-prog-item">
-              <div className="wp-prog-time">4:35 PM</div>
+              <div className="wp-prog-time">3:35 PM</div>
               <div className="wp-prog-dot wp-prog-dot--accent"></div>
               <div className="wp-prog-event">
                 <div className="wp-prog-title">Bridal March</div>
@@ -279,7 +279,7 @@ export default function WeddingPartyCard() {
               </div>
             </div>
             <div className="wp-prog-item">
-              <div className="wp-prog-time">4:40 PM</div>
+              <div className="wp-prog-time">3:40 PM</div>
               <div className="wp-prog-dot"></div>
               <div className="wp-prog-event">
                 <div className="wp-prog-title">Opening Prayer &amp; Welcome</div>
@@ -287,7 +287,7 @@ export default function WeddingPartyCard() {
               </div>
             </div>
             <div className="wp-prog-item">
-              <div className="wp-prog-time">4:45 PM</div>
+              <div className="wp-prog-time">3:45 PM</div>
               <div className="wp-prog-dot"></div>
               <div className="wp-prog-event">
                 <div className="wp-prog-title">Message</div>
@@ -295,7 +295,7 @@ export default function WeddingPartyCard() {
               </div>
             </div>
             <div className="wp-prog-item">
-              <div className="wp-prog-time">5:05 PM</div>
+              <div className="wp-prog-time">4:05 PM</div>
               <div className="wp-prog-dot"></div>
               <div className="wp-prog-event">
                 <div className="wp-prog-title">Exchange of Vows &amp; Rings</div>
@@ -303,7 +303,7 @@ export default function WeddingPartyCard() {
               </div>
             </div>
             <div className="wp-prog-item">
-              <div className="wp-prog-time">5:20 PM</div>
+              <div className="wp-prog-time">4:20 PM</div>
               <div className="wp-prog-dot"></div>
               <div className="wp-prog-event">
                 <div className="wp-prog-title">Candle, Veil &amp; Cord Ceremony</div>
@@ -311,7 +311,7 @@ export default function WeddingPartyCard() {
               </div>
             </div>
             <div className="wp-prog-item">
-              <div className="wp-prog-time">5:35 PM</div>
+              <div className="wp-prog-time">4:35 PM</div>
               <div className="wp-prog-dot"></div>
               <div className="wp-prog-event">
                 <div className="wp-prog-title">Signing of the Marriage Certificate</div>
@@ -319,7 +319,7 @@ export default function WeddingPartyCard() {
               </div>
             </div>
             <div className="wp-prog-item">
-              <div className="wp-prog-time">5:40 PM</div>
+              <div className="wp-prog-time">4:40 PM</div>
               <div className="wp-prog-dot wp-prog-dot--gold"></div>
               <div className="wp-prog-event">
                 <div className="wp-prog-title">First Kiss, Pictorial &amp; Recessional</div>
@@ -327,7 +327,7 @@ export default function WeddingPartyCard() {
               </div>
             </div>
             <div className="wp-prog-item">
-              <div className="wp-prog-time">6:00 PM</div>
+              <div className="wp-prog-time">5:00 PM</div>
               <div className="wp-prog-dot"></div>
               <div className="wp-prog-event">
                 <div className="wp-prog-title">Cocktail Hour</div>
@@ -335,7 +335,7 @@ export default function WeddingPartyCard() {
               </div>
             </div>
             <div className="wp-prog-item">
-              <div className="wp-prog-time">7:30 PM</div>
+              <div className="wp-prog-time">6:30 PM</div>
               <div className="wp-prog-dot wp-prog-dot--rose"></div>
               <div className="wp-prog-event">
                 <div className="wp-prog-title">Reception &amp; Dinner</div>

@@ -8,7 +8,7 @@ export default function DetailsRow() {
           </div>
           <div>
             <div className="card-title">Ceremony</div>
-            <div className="card-sub">4:30 PM sharp</div>
+            <div className="card-sub">3:30 PM sharp</div>
           </div>
         </div>
         <div className="card-body" style={{ padding: '14px 18px 18px' }}>
@@ -19,7 +19,7 @@ export default function DetailsRow() {
             </div>
             <div className="detail-line">Soirée Events Place</div>
             <div className="detail-line" style={{ marginTop: '6px' }}>
-              Guests seated from 4:00 PM. First come, first seated.
+              Guests seated from 3:00 PM. First come, first seated.
             </div>
           </div>
         </div>
@@ -32,7 +32,7 @@ export default function DetailsRow() {
           </div>
           <div>
             <div className="card-title">Reception</div>
-            <div className="card-sub">7:30 PM onwards</div>
+            <div className="card-sub">6:30 PM onwards</div>
           </div>
         </div>
         <div className="card-body" style={{ padding: '14px 18px 18px' }}>
@@ -43,7 +43,7 @@ export default function DetailsRow() {
             </div>
             <div className="detail-line">Soirée Events Place</div>
             <div className="detail-line" style={{ marginTop: '6px' }}>
-              Cocktails 6:00 PM · Dinner 7:30 PM · Dancing until midnight.
+              Cocktails 5:00 PM · Dinner 6:30 PM · Dancing until midnight.
             </div>
           </div>
         </div>
